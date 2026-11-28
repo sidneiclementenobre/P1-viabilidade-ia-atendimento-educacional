@@ -1,7 +1,7 @@
 # MEMORANDO TÉCNICO — P1: Análise de Viabilidade de IA no Atendimento Estudantil
 
 **Para:** Direção Acadêmica e Coordenação de Atendimento  
-**De:** [SEU NOME COMPLETO]  
+**De:** Sidnei Clemente Nobre  
 **Assunto:** Parecer Técnico sobre Viabilidade, Riscos e Governança de IA (LLMs) na Triagem Estudantil  
 
 ---
